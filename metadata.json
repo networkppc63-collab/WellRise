@@ -1,0 +1,6 @@
+{
+  "name": "CircO2 Nitric Oxide Supplement",
+  "description": "An affiliate bridge landing page for CircO2 Nitric Oxide Supplement, promoting healthy circulation, energy, and vitality with links to the official website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
